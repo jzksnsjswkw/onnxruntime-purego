@@ -1,11 +1,11 @@
 package onnxruntime
 
 import (
-	"runtime"
 	"context"
 	"errors"
 	"fmt"
 	"io"
+	"runtime"
 	"unsafe"
 
 	"github.com/shota3506/onnxruntime-purego/internal/cstrings"
