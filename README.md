@@ -1,5 +1,5 @@
 # onnxruntime-purego
-[![Go Reference](https://pkg.go.dev/badge/github.com/shota3506/onnxruntime-purego.svg)](https://pkg.go.dev/github.com/shota3506/onnxruntime-purego)
+[![Go Reference](https://pkg.go.dev/badge/github.com/jzksnsjswkw/onnxruntime-purego.svg)](https://pkg.go.dev/github.com/jzksnsjswkw/onnxruntime-purego)
 
 Pure Go bindings for [ONNX Runtime](https://github.com/microsoft/onnxruntime) using [ebitengine/purego](https://github.com/ebitengine/purego).
 
@@ -39,7 +39,7 @@ Alternatively, you can specify a custom path when creating the runtime.
 ## Installation
 
 ```bash
-go get github.com/shota3506/onnxruntime-purego
+go get github.com/jzksnsjswkw/onnxruntime-purego
 ```
 
 ## Examples

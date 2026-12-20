@@ -3,8 +3,8 @@ package genai
 import (
 	"fmt"
 
-	"github.com/shota3506/onnxruntime-purego/genai/internal/api"
-	"github.com/shota3506/onnxruntime-purego/internal/cstrings"
+	"github.com/jzksnsjswkw/onnxruntime-purego/genai/internal/api"
+	"github.com/jzksnsjswkw/onnxruntime-purego/internal/cstrings"
 )
 
 // MultiModalProcessor handles processing of multi-modal inputs (text, images, audio).

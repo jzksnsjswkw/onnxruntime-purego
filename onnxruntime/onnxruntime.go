@@ -3,7 +3,7 @@ package onnxruntime
 import (
 	"errors"
 
-	"github.com/shota3506/onnxruntime-purego/onnxruntime/internal/api"
+	"github.com/jzksnsjswkw/onnxruntime-purego/onnxruntime/internal/api"
 )
 
 var (

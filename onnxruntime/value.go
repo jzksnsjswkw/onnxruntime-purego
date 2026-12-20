@@ -5,7 +5,7 @@ import (
 	"runtime"
 	"unsafe"
 
-	"github.com/shota3506/onnxruntime-purego/onnxruntime/internal/api"
+	"github.com/jzksnsjswkw/onnxruntime-purego/onnxruntime/internal/api"
 )
 
 // TensorData is a type constraint for supported tensor data types.
@@ -20,9 +20,9 @@ type TensorData interface {
 // Value represents an ONNX Runtime value, typically a tensor.
 // Values are used as inputs and outputs for model inference.
 type Value struct {
-	ptr     api.OrtValue
-	infoPtr api.OrtTensorTypeAndShapeInfo
-	runtime *Runtime
+	ptr         api.OrtValue
+	infoPtr     api.OrtTensorTypeAndShapeInfo
+	runtime     *Runtime
 	cleanup     runtime.Cleanup // handle to cancel GC cleanup of OrtValue
 	infoCleanup runtime.Cleanup // handle to cancel GC cleanup of TensorTypeAndShapeInfo
 

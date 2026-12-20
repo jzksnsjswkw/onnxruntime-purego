@@ -5,7 +5,7 @@ import (
 	"unsafe"
 
 	"github.com/ebitengine/purego"
-	"github.com/shota3506/onnxruntime-purego/internal/cstrings"
+	"github.com/jzksnsjswkw/onnxruntime-purego/internal/cstrings"
 )
 
 // apiBase is the common structure across all API versions.

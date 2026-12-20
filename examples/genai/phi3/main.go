@@ -7,7 +7,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/shota3506/onnxruntime-purego/genai"
+	"github.com/jzksnsjswkw/onnxruntime-purego/genai"
 )
 
 var (

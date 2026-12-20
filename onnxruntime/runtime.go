@@ -6,9 +6,9 @@ import (
 	"slices"
 	"unsafe"
 
-	"github.com/shota3506/onnxruntime-purego/internal/cstrings"
-	"github.com/shota3506/onnxruntime-purego/onnxruntime/internal/api"
-	v23 "github.com/shota3506/onnxruntime-purego/onnxruntime/internal/api/v23"
+	"github.com/jzksnsjswkw/onnxruntime-purego/internal/cstrings"
+	"github.com/jzksnsjswkw/onnxruntime-purego/onnxruntime/internal/api"
+	v23 "github.com/jzksnsjswkw/onnxruntime-purego/onnxruntime/internal/api/v23"
 )
 
 // supportedAPIVersions lists all API versions supported by this library.

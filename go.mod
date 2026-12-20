@@ -1,4 +1,4 @@
-module github.com/shota3506/onnxruntime-purego
+module github.com/jzksnsjswkw/onnxruntime-purego
 
 go 1.25
 

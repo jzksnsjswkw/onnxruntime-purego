@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/shota3506/onnxruntime-purego/onnxruntime"
+	"github.com/jzksnsjswkw/onnxruntime-purego/onnxruntime"
 )
 
 func TestE2E(t *testing.T) {

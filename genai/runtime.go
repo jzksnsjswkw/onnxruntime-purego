@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"runtime"
 
-	"github.com/shota3506/onnxruntime-purego/genai/internal/api"
+	"github.com/jzksnsjswkw/onnxruntime-purego/genai/internal/api"
 )
 
 // getDefaultLibraryName returns the default GenAI library name based on the current platform.

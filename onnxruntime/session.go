@@ -8,8 +8,8 @@ import (
 	"runtime"
 	"unsafe"
 
-	"github.com/shota3506/onnxruntime-purego/internal/cstrings"
-	"github.com/shota3506/onnxruntime-purego/onnxruntime/internal/api"
+	"github.com/jzksnsjswkw/onnxruntime-purego/internal/cstrings"
+	"github.com/jzksnsjswkw/onnxruntime-purego/onnxruntime/internal/api"
 )
 
 // SessionOptions configures options for creating an inference session.
