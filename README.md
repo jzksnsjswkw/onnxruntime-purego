@@ -1,4 +1,16 @@
 # onnxruntime-purego
+
+> **Fork note** — this is a fork of [shota3506/onnxruntime-purego](https://github.com/shota3506/onnxruntime-purego)
+> published as `github.com/jzksnsjswkw/onnxruntime-purego`. Besides upstream `main` it carries:
+>
+> - **Windows support** (upstream PR [#17](https://github.com/shota3506/onnxruntime-purego/pull/17)):
+>   `syscall.LoadLibrary` instead of the Unix-only `purego.Dlopen`, and UTF-16 (`ORTCHAR_T` = `wchar_t`)
+>   model paths for `CreateSession` so file-backed models actually load on Windows.
+> - **Tensor buffer lifetime fix** (upstream PR [#16](https://github.com/shota3506/onnxruntime-purego/pull/16)):
+>   `NewTensorValue` pins the Go slice behind a zero-copy tensor until `Value.Close()`, preventing the GC
+>   from collecting it mid-inference.
+>
+> Module path and all internal imports were rewritten to this fork, so `go get github.com/jzksnsjswkw/onnxruntime-purego` works directly.
 [![Go Reference](https://pkg.go.dev/badge/github.com/jzksnsjswkw/onnxruntime-purego.svg)](https://pkg.go.dev/github.com/jzksnsjswkw/onnxruntime-purego)
 
 Pure Go bindings for [ONNX Runtime](https://github.com/microsoft/onnxruntime) using [ebitengine/purego](https://github.com/ebitengine/purego).
